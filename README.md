@@ -63,7 +63,7 @@ DenOS is still an experimental hobby OS, not a Linux replacement or a complete m
 
 Fixed NASM `.bss` alignment directives and the incorrectly scoped GDT pointer symbol. Run `make -f tests/Makefile boot-asm-check` for the regression check, then `make build` with NASM, GRUB rescue tools and Xorriso installed to assemble and link the bootable ISO.
 
-## Previous release 9.5.0 highlights
+## Previous release highlights
 
 - **Four-level virtual-memory manager:** `kernel/mm/paging.c` attaches to the existing bootstrap CR3 without replacing the identity map. It provides checked map, explicit remap, query, protect and unmap operations for 4 KiB pages; it recognizes and safely splits existing 2 MiB and 1 GiB mappings.
 - **Permission and address checks:** validates canonical virtual addresses, physical alignment/address width, supported flags, NX/global-page capability, and writable+executable policy. Enables supervisor write-protect (CR0.WP), NXE where supported, and PGE where supported.
