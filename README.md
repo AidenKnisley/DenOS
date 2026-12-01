@@ -59,7 +59,7 @@ DenOS is still an experimental hobby OS, not a Linux replacement or a complete m
 - Preserved DenFS v4 long paths/migration and the Aiden C 5.3.0 expansion from 0.5.0.
 
 
-## 9.5.2 bootstrap assembly fix (previous release)
+## bootstrap assembly fix from previous release
 
 Fixed NASM `.bss` alignment directives and the incorrectly scoped GDT pointer symbol. Run `make -f tests/Makefile boot-asm-check` for the regression check, then `make build` with NASM, GRUB rescue tools and Xorriso installed to assemble and link the bootable ISO.
 
